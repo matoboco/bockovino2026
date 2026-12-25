@@ -28,7 +28,7 @@ p { text-wrap: pretty; }
 a { color: inherit; text-decoration-thickness: .07em; text-underline-offset: .18em; }
 a:hover { text-decoration-thickness: .14em; }
 a[href^="tel:"] { white-space: nowrap; }
-img, svg, canvas { display: block; max-width: 100%; }
+img, svg { display: block; max-width: 100%; }
 :focus-visible { outline: 3px solid var(--popruh); outline-offset: 4px; border-radius: 2px; }
 .stlpec > * + * { margin-top: .85em; }
 
@@ -161,14 +161,9 @@ h1 { font-size: clamp(3rem, 1rem + 4.7vw, 6.4rem); line-height: .9; letter-spaci
 
 /* Pivnica */
 .pivnica { background: var(--bunda); color: #eceef3; }
-.pivnica-text { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2rem 1.5rem; max-width: calc(var(--sirka) + 2 * var(--okraj)); margin-inline: auto; padding: clamp(4.5rem, 8vw, 8rem) var(--okraj) 3rem; }
+.pivnica-text { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2rem 1.5rem; max-width: calc(var(--sirka) + 2 * var(--okraj)); margin-inline: auto; padding: clamp(4.5rem, 8vw, 8rem) var(--okraj); }
 .pivnica h2 { grid-column: 1 / 7; }
 .pivnica .stlpec { grid-column: 7 / -1; max-width: 36rem; color: #d5d8e1; }
-.pivnica canvas { width: 100%; height: 34rem; }
-.pivnica figcaption { display: flex; flex-wrap: wrap; gap: .3rem 2.2rem; padding: 1.2rem var(--okraj) 1.6rem; }
-.pivnica figcaption span::before { content: ""; display: inline-block; width: .55em; height: .55em; margin-right: .5em; border-radius: 50%; background: var(--c); }
-.svetla { --c: var(--kosela); }
-.tmava { --c: #6b6a78; }
 
 /* Degustácie */
 .degustacie { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2rem 1.5rem; max-width: calc(var(--sirka) + 2 * var(--okraj)); margin-inline: auto; padding: clamp(4.5rem, 8vw, 8rem) var(--okraj); }
@@ -206,7 +201,7 @@ input:focus-visible, textarea:focus-visible { outline-offset: 0; }
 
 .pata { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding: 1.6rem var(--okraj) 1.9rem; background: var(--bunda); color: #c9cdd8; }
 .pata a + a { margin-left: 1.5rem; }
-.pribeh :focus-visible, .pivnica :focus-visible, .pata :focus-visible { outline-color: var(--kosela); }
+.pribeh :focus-visible, .pata :focus-visible { outline-color: var(--kosela); }
 
 @media (min-width: 70rem) {
     /* biele zaplnia prvý rad, ružové, červené a poznámka o nákupe druhý */

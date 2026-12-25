@@ -30,7 +30,7 @@ Volám sa Marián Bočko a pochádzam zo sedliackej rodiny, z maminej i otcovej 
 - **Červené vína:** Zameranie na dlhodobejšie vyzrievanie.
 - **Histamín:** Garantovaná nízka hladina histamínu (vďaka vlastnému pestovaniu).
 - **Spracovanie:** Ručný zber, ošetrenie muštov len bentonitom, sterilné plnenie na vlastnej plničke.
-- **Objem:** Cca 20 – 30 000 fliaš ročne.
+- **Objem:** Na webe sa neuvádza. Starý údaj (cca 20 – 30 000 fliaš ročne) už podľa majiteľa webu neplatí (december 2026).
 
 ## Služby a Degustácie
 - **Kde:** Priamo vo vinárstve alebo v degustačnej miestnosti neďaleko vinárstva (pre väčšie skupiny 20–30 ľudí).

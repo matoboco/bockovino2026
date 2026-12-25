@@ -14,7 +14,6 @@ python3 -m http.server 8000 --directory web
 - **Farby vín:** `web/css/style.css`, pravidlá `#muller` až `#ruby-cabernet` (`--w` farba, `--d` hlbší tón, `--h` linka hladiny).
   Pri novom víne treba pridať jeho `id` aj sem. Na širokej obrazovke je miesto pre 7 bielych, 3 ružové a 2 červené;
   pri inom počte upravte rozloženie v `@media (min-width: 70rem)`.
-- **Počet fliaš:** `VSETKY` a `ISTE` v `web/js/flase.js`, popis pod obrázkom a `aria-label` v `index.html`.
 - **Formulár:** `web/js/formular.js`, odosiela na Formspree. Je oddelený od ostatných skriptov, aby ho ich chyba nezastavila.
 - Po zmene CSS alebo JS zvýšte číslo `?v=` v `index.html`.
 
