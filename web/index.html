@@ -3,51 +3,42 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Vinárstvo BOČKO | Rodinné vinárstvo zo Šenkvíc</title>
-    <meta name="description"
-        content="Rodinné vinárstvo Bočko zo Šenkvíc. Tradičná výroba vína s láskou a úctou k prírode.">
-
-    <!-- SEO & Meta Tags -->
-    <link rel="canonical" href="https://www.mbocko.sk/">
-    <meta name="keywords"
-        content="vinárstvo, víno, Šenkvice, Bočko, rodinné vinárstvo, ochutnávka vína, slovenské víno, Malokarpatská oblasť">
+    <meta name="description" content="Rodinné vinárstvo zo Šenkvíc, založené v apríli 1991. Dvanásť vín z vlastných vinohradov, degustácie a nákup po telefonickom dohovore.">
+    <link rel="canonical" href="https://www.bockovino.sk/">
     <meta name="author" content="Vinárstvo BOČKO">
     <meta name="robots" content="index, follow">
-    <!-- Open Graph / Facebook -->
+    <meta name="theme-color" content="#bbc3d0">
+
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.mbocko.sk/">
+    <meta property="og:url" content="https://www.bockovino.sk/">
     <meta property="og:title" content="Vinárstvo BOČKO | Rodinné vinárstvo zo Šenkvíc">
-    <meta property="og:description"
-        content="Rodinné vinárstvo Bočko zo Šenkvíc. Tradičná výroba vína s láskou a úctou k prírode. Ochutnajte naše vína priamo vo vinárstve.">
-    <meta property="og:image" content="https://www.mbocko.sk/assets/images/hero-bg.png">
+    <meta property="og:description" content="Rodinné vinárstvo zo Šenkvíc, založené v apríli 1991. Dvanásť vín z vlastných vinohradov, degustácie a nákup po telefonickom dohovore.">
+    <meta property="og:image" content="https://www.bockovino.sk/assets/og-bockovino.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta property="og:locale" content="sk_SK">
     <meta property="og:site_name" content="Vinárstvo BOČKO">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://www.mbocko.sk/">
-    <meta property="twitter:title" content="Vinárstvo BOČKO | Rodinné vinárstvo zo Šenkvíc">
-    <meta property="twitter:description"
-        content="Rodinné vinárstvo Bočko zo Šenkvíc. Tradičná výroba vína s láskou a úctou k prírode.">
-    <meta property="twitter:image" content="https://www.mbocko.sk/assets/images/hero-bg.png">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="assets/images/logo.png">
-    
-
-    <!-- Structured Data (Schema.org) -->
-    
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Winery",
       "name": "Vinárstvo BOČKO",
-      "image": "https://www.mbocko.sk/assets/images/logo.png",
-      "@id": "https://www.mbocko.sk",
-      "url": "https://www.mbocko.sk",
+      "image": "https://www.bockovino.sk/assets/og-bockovino.jpg",
+      "logo": "https://www.bockovino.sk/assets/logo.svg",
+      "@id": "https://www.bockovino.sk/",
+      "url": "https://www.bockovino.sk/",
       "telephone": "+421905446150",
       "email": "vino@mbocko.sk",
+      "foundingDate": "1991-04",
+      "founder": { "@type": "Person", "name": "Ing. Marián Bočko" },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Družstevná 49",
@@ -62,15 +53,7 @@
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
-        ],
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
         "opens": "15:00",
         "closes": "18:00",
         "description": "Na základe telefonického dohovoru"
@@ -83,446 +66,311 @@
     }
     </script>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
-        rel="stylesheet">
-
-    <!-- Leaflet CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-
-    <!-- Leaflet JS -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-
-    <!-- Alpine.js -->
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/style.css?v=6">
+    <link rel="preload" href="assets/fonts/grenze-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/grenze-latin-ext-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=10">
+    <script src="js/formular.js?v=1" defer></script>
+    <script src="js/vina.js?v=1" defer></script>
+    <script src="js/flase.js?v=1" defer></script>
 </head>
 
-<body x-data="vinarstvoApp()">
+<body>
+    <a class="preskocit" href="#obsah">Preskočiť na obsah</a>
 
-    <header class="main-header">
-        <div class="container header-container">
-            <div class="logo">
-                <a href="#domov">
-                    <img src="assets/images/logo.png" alt="Vinárstvo BOČKO Logo" class="logo-img">
-                </a>
-            </div>
-            <nav class="main-nav" :class="{ 'active': mobileMenuOpen }">
-                <ul>
-                    <li><a href="#domov" class="active" @click="mobileMenuOpen = false">Domov</a></li>
-                    <li><a href="#o-nas" @click="mobileMenuOpen = false">O nás</a></li>
-                    <li><a href="#vinohrady" @click="mobileMenuOpen = false">Vinohrady</a></li>
-                    <li><a href="#vina" @click="mobileMenuOpen = false">Vína</a></li>
-                    <li><a href="#kontakt" @click="mobileMenuOpen = false">Kontakt</a></li>
-                </ul>
+    <div class="uvod" id="domov">
+        <header class="hlavicka">
+            <a class="znacka" href="#domov"><svg class="logo" role="img" aria-label="Bockovino, anno 1991" viewBox="0 5 205 71" fill="currentColor" color="#1c1e27"><defs><g id="b"><path d="M69.5 63 97.3 64.4V205.1L69.5 206.8V204.2C82 199 86.8 186 86.8 163V100C86.8 82 82 70 69.5 65.2Z"/><path fill-rule="evenodd" d="M107.5 64.4C115 63.8 122 63 130 63 154 63 167 82 167 101 167 115 160 125 149.5 130.2 168 133.5 178 149 178 168 178 192 161 206.8 138 206.8 127 206.8 118 205.3 107.5 205.1ZM118.2 128V100C118.2 90 119 82 120.5 76.5 123 74 127 73.2 130 73.2 146 73.2 155.8 85 155.8 100 155.8 117 146 128 128 128ZM118.2 137.2V165C118.2 178 119.5 188 124 194 127.5 196 132 197 138 197 155 197 166.5 185 166.5 166 166.5 148 154 137.2 134 137.2Z"/><path d="M162.5 67C180 71.5 189.3 84 189.3 98 189.3 111 182 121 169.5 125.8 174.5 118 177.2 109 177.2 99 177.2 86 172 75 162.5 67ZM176 133.3C191 138 200.3 150 200.3 167 200.3 184 191 196.5 176.5 201.6 184.5 192 188.3 181 188.3 168 188.3 154 184 143 176 133.3Z"/></g><g id="o"><path fill-rule="evenodd" d="M0-10.5C4.8-10.5 8.15-5.9 8.15 0 8.15 5.9 4.8 10.5 0 10.5-4.8 10.5-8.15 5.9-8.15 0-8.15-5.9-4.8-10.5 0-10.5ZM0-9.05C-3.9-9.05-6.5-5.1-6.5 0-6.5 5.1-3.9 9.05 0 9.05 3.9 9.05 6.5 5.1 6.5 0 6.5-5.1 3.9-9.05 0-9.05Z"/><path id="z" d="M-8-8.1C-10.3-6.1-11.5-3.2-11.5 0-11.5 3.2-10.3 6.1-8 8.1-9.3 5.7-9.95 3-9.95 0-9.95-3-9.3-5.7-8-8.1Z"/><use href="#z" transform="scale(-1 1)"/></g><path id="s" d="M0 31.1 3.9 31.3V51L0 51.3V50.9C1.75 50.2 2.4 48.4 2.4 45.2V36.4C2.4 33.8 1.75 32.1 0 31.4Z"/></defs><use href="#b" transform="matrix(.14 0 0 .14 -9.7 22.25)"/><use href="#o" x="32.05" y="41.05"/><path d="M65.5 32C63.4 31.1 61.1 30.55 58.6 30.55 52.7 30.55 48.9 35.1 48.9 41.05 48.9 47.2 52.8 51.55 58.6 51.55 61.2 51.55 63.4 51.1 65.1 50.3L65.7 46.9C64.1 49 61.7 50.05 58.9 50.05 53.8 50.05 50.55 46.3 50.55 41.05 50.55 35.8 53.7 32.05 58.4 32.05 61.9 32.05 64.2 34 65 37.7H65.6Z"/><use href="#z" x="57.2" y="41.05"/><use href="#s" x="68"/><use href="#s" transform="matrix(-1 0 0 1 77.05 0)"/><path d="M75 39.3 85.7 51.1H83.6L74.6 41.2ZM77 38.6 82.5 33.9C83.5 33 83.3 31.9 82 31.1H90C88 31.7 86.6 32.6 85.1 33.9L79.2 38.8 88.6 49.2C89.5 50.2 90.3 50.9 91.5 51.5L88.1 51.1Z"/><use href="#o" x="102.35" y="41.05"/><path d="M113.3 31.1H116.9C117.4 31.1 117.6 31.3 117.9 31.9L126.9 50.2 126.4 51.3H125.5L116.8 33.5C116 32.1 115 31.4 113.3 31.1ZM118.4 31.1H122.3C121.2 31.5 121 32 121.5 33L127.7 45.6 132.8 34C133.5 32.4 133.1 31.6 131.2 31.1H137.5C135.9 31.6 135.2 32.4 134.5 33.9L127.7 48.6H127.2L119.9 33.4C119.4 32.2 119.1 31.5 118.4 31.1Z"/><path fill-rule="evenodd" d="M144.5 6.2C145.6 6.2 146.2 6.9 145.95 7.9 145.7 8.8 145.35 9.3 145.38 10.2L145.65 18.6C145.9 19.8 145.95 21 145.75 22.3 146.2 23.2 147.5 23.6 149 23.8L152.6 24C153.25 24.1 153.25 25 152.6 25.1L148 25.2C147.4 25.3 147.7 25.7 148.3 25.9 149.2 26.2 149.1 27.1 148.3 27.25 147.4 27.5 147.15 28.1 147.15 29.2V30.8L149 31.1 147.2 32.3 147.15 39.3 148.1 40.2 147.1 41.6 146.9 50 145.75 75H145.15L145.05 50 145.2 42.6 146 40.6V29C146 27.4 146.2 26.7 146.9 26.2L144.5 25.7 142.1 26.2C142.8 26.7 143 27.4 143 29V40.6L143.8 42.6 143.95 50 143.85 75H143.25L142.1 50 141.9 41.6 140.9 40.2 141.85 39.3 141.8 32.3 140 31.1 141.85 30.8V29.2C141.85 28.1 141.6 27.5 140.7 27.25 139.9 27.1 139.8 26.2 140.7 25.9 141.3 25.7 141.6 25.3 141 25.2L136.4 25.1C135.75 25 135.75 24.1 136.4 24L140 23.8C141.5 23.6 142.8 23.2 143.25 22.3 143.05 21 143.1 19.8 143.35 18.6L143.62 10.2C143.65 9.3 143.3 8.8 143.05 7.9 142.8 6.9 143.4 6.2 144.5 6.2Z"/><path d="M152 31.1H154.9L176.9 48.9V51.5H176.6L159.75 37.4V48.4C159.75 50 160.7 50.9 162.9 51.5L158.9 51.1 155.1 51.5C157.2 50.9 158.1 50 158.1 48.4V36L154.9 33.3C153.9 32.3 153 31.6 152 31.1ZM157.5 31.1H159.4L175.1 43.7V34C175.1 32.5 174.3 31.6 172 31.1H180C177.7 31.6 176.9 32.5 176.9 34V47.5L158.7 32.9C158.3 32.3 158 31.6 157.5 31.1Z"/><use href="#o" x="193.2" y="41.05"/><path fill="none" stroke="currentColor" stroke-width=".78" stroke-miterlimit="8" d="M104.3 65.9 106.7 61.1 109.1 65.9M105.1 64.3H108.3M113.4 65.9V61.6L117.6 65.2V60.7M122.4 65.9V61.6L126.6 65.2V60.7M134.2 60.85A2.45 2.45 0 1 1 134.2 65.75 2.45 2.45 0 1 1 134.2 60.85ZM152.6 61.7 154 61.1V65.9M163.3 62.4A1.55 1.55 0 1 1 160.2 62.4 1.55 1.55 0 1 1 163.3 62.4C163.3 63.4 162.4 64.4 161.2 65.8M171.1 62.4A1.55 1.55 0 1 1 168 62.4 1.55 1.55 0 1 1 171.1 62.4C171.1 63.4 170.2 64.4 169 65.8M175.9 61.7 177.3 61.1V65.9"/></svg></a>
+            <nav aria-label="Hlavná navigácia">
+                <a href="#o-nas">Príbeh</a>
+                <a href="#vina">Vína</a>
+                <a href="#vinohrady">Vinohrady</a>
+                <a href="#degustacie">Degustácie</a>
+                <a href="#kontakt">Kontakt</a>
             </nav>
-            <div class="mobile-menu-toggle" @click="mobileMenuOpen = !mobileMenuOpen" :class="{ 'active': mobileMenuOpen }">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+        </header>
+
+        <div class="uvod-text">
+            <h1>Volám sa Marián&nbsp;Bočko a&nbsp;robím víno v&nbsp;Šenkviciach.</h1>
+            <p>Naše rodinné vinárstvo sme založili v&nbsp;apríli 1991. Vínu a&nbsp;viniču sa však v&nbsp;našej rodine venujeme už niekoľko generácií, ja osobne viac ako 40 rokov.</p>
+            <p class="volby">
+                <a class="tlacidlo" href="tel:+421905446150">Zavolať +421 905 446 150</a>
+                <a class="odkaz" href="#vina">Pozrieť vína</a>
+            </p>
         </div>
-    </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="domov" class="hero">
-            <div class="hero-bg">
-                <img :src="seasonalBackground.src" :alt="seasonalBackground.alt">
-            </div>
-            <div class="hero-overlay"></div>
-            <div class="hero-content container text-center">
-                <h1 class="hero-title">Rodinné vinárstvo zo Šenkvíc</h1>
-                <p class="hero-subtitle">Tradícia, ktorá chutí. Vína robené s láskou a úctou k prírode.</p>
-                <a href="#vina" class="btn btn-primary">Ochutnajte naše vína</a>
-            </div>
-        </section>
+        <picture class="portret">
+            <source srcset="assets/marian-bocko.webp" type="image/webp">
+            <img src="assets/marian-bocko.jpg" width="600" height="462" alt="Ing. Marián Bočko" fetchpriority="high">
+        </picture>
+    </div>
 
-        <!-- Intro Section -->
-        <section class="intro section-padding">
-            <div class="container">
-                <div class="intro-grid">
-                    <div class="intro-text">
-                        <h2>Vitajte u Bočkovcov</h2>
-                        <p>Naše rodinné vinárstvo sme založili v apríli 1991, avšak výrobe vína a pestovaniu viniča sa v
-                            našej rodine venujeme už niekoľko generácií. Základom našej práce je vinohrad a poctivý
-                            prístup.</p>
-                        <a href="#o-nas" class="btn btn-secondary mt-md">Náš príbeh</a>
-                    </div>
-                    <div class="intro-image">
-                        <img src="assets/images/wine-glass.png" alt="Pohár vína vo vinohrade"
-                            class="img-rounded shadow">
-                    </div>
-                </div>
+    <main id="obsah">
+        <section class="pribeh" id="o-nas">
+            <h2>S&nbsp;hroznom od detstva</h2>
+            <p class="velky">Pochádzam zo sedliackej rodiny, z&nbsp;maminej i&nbsp;otcovej strany. Od detstva som videl, ako dedo dorába víno v&nbsp;pivnici pod chalupou.</p>
+            <div class="stlpec">
+                <p>Moji starí rodičia žili v&nbsp;Šenkviciach a&nbsp;okrem iného sa venovali aj pestovaniu viniča a&nbsp;výrobe vína.</p>
+                <p>Láska k&nbsp;pôde a&nbsp;remeslu sa preniesla aj na mňa. V&nbsp;tradícii pokračujeme s&nbsp;modernými poznatkami, ale s&nbsp;rovnakou úctou k&nbsp;prírode.</p>
             </div>
         </section>
 
-        <!-- O nas Section -->
-        <section id="o-nas" class="section-padding bg-light">
-            <div class="container">
-                <div class="section-header text-center mb-lg">
-                    <h2>Náš príbeh</h2>
-                    <p>Rodinná tradícia zo Šenkvíc</p>
-                </div>
-                <div class="intro-grid">
-                    <div class="intro-image">
-                        <img src="assets/images/marian-bocko.jpg" alt="Ing. Marián Bočko" class="img-rounded shadow">
+        <section class="vina" id="vina">
+            <div class="vina-uvod">
+                <h2>Dvanásť vín</h2>
+                <p>Od ľahkých aromatických až po dlhšie vyzrievajúce. Vyberte si pohár a&nbsp;prečítajte si, ako víno chutí a&nbsp;k čomu sa hodí.</p>
+            </div>
+            <div class="prestieranie">
+                <section class="skupina biele" aria-labelledby="biele">
+                    <h3 id="biele">Biele</h3>
+                    <button type="button" class="vzorka" id="muller" aria-expanded="true" aria-controls="muller-popis" style="--i: 0">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Müller Thurgau</span>
+                        <span class="druh">suché</span>
+                    </button>
+                    <div class="popis" id="muller-popis">
+                        <h4>Müller Thurgau</h4>
+                        <p class="typ">Biele, suché</p>
+                        <p class="chut">Ľahké, nekomplikované víno s&nbsp;jemnou muškátovo-ovocnou vôňou. Má nižší obsah kyselín, vďaka čomu je veľmi harmonické a&nbsp;príjemne pitné.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Jednoduché úpravy hydiny, cestoviny, mäkké syry.</p>
                     </div>
-                    <div class="content-block">
-                        <h3>Od koreňov k vínu</h3>
-                        <p>Naše rodinné vinárstvo sme založili v apríli 1991. Avšak výrobe vína a pestovaniu viniča sa
-                            venuje v našej rodine už niekoľko generácií. Ja osobne už viac ako 40 rokov.</p>
-                        <p>Volám sa <strong>Marián Bočko</strong> a pochádzam zo sedliackej rodiny, z maminej i otcovej
-                            strany. Moji starí rodičia žili v Šenkviciach a okrem iného sa venovali aj pestovaniu viniča
-                            a výrobe vína. Od detstva som sa teda stretával s hroznom a videl, ako dedo dorába víno v
-                            pivnici pod chalupou.</p>
-                        <p>Táto láska k pôde a remeslu sa preniesla aj na mňa. Dnes pokračujeme v tradícii s využitím
-                            moderných poznatkov, ale so stále rovnakou úctou k prírode.</p>
+                    <button type="button" class="vzorka" id="solaris-suche" aria-expanded="true" aria-controls="solaris-suche-popis" style="--i: 1">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Solaris</span>
+                        <span class="druh">suché</span>
+                    </button>
+                    <div class="popis" id="solaris-suche-popis">
+                        <h4>Solaris</h4>
+                        <p class="typ">Biele, suché</p>
+                        <p class="chut">Moderná interspecifická odroda s&nbsp;výraznou ovocnou arómou po citrusoch a&nbsp;tropickom ovocí. Svieže, minerálne víno s&nbsp;príjemnou chuťou. Odolná odroda pestovaná s&nbsp;minimálnym chemickým ošetrením.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Ryby, morské plody, ľahké šaláty, sushi.</p>
                     </div>
-                </div>
+                    <button type="button" class="vzorka" id="veltlin" aria-expanded="true" aria-controls="veltlin-popis" style="--i: 2">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Veltlínske zelené</span>
+                        <span class="druh">suché</span>
+                    </button>
+                    <div class="popis" id="veltlin-popis">
+                        <h4>Veltlínske zelené</h4>
+                        <p class="typ">Biele, suché</p>
+                        <p class="chut">Klasika Malokarpatskej oblasti. Víno žltozelenej farby, vo vôni dominujú tóny mandlí a&nbsp;lipového kvetu. Chuť je korenistá, plná a&nbsp;svieža.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Tradičné slovenské jedlá, bravčové mäso, hydina.</p>
+                    </div>
+                    <button type="button" class="vzorka" id="rizling-vlassky" aria-expanded="true" aria-controls="rizling-vlassky-popis" style="--i: 3">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Rizling vlašský</span>
+                        <span class="druh">suché</span>
+                    </button>
+                    <div class="popis" id="rizling-vlassky-popis">
+                        <h4>Rizling vlašský</h4>
+                        <p class="typ">Biele, suché</p>
+                        <p class="chut">Víno s&nbsp;jemnou kvetinovou vôňou a&nbsp;sviežou chuťou s&nbsp;typickou odrodovou kyselinkou. Veľmi obľúbené a&nbsp;pitné víno.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Studené predjedlá, ryby, zeleninové šaláty.</p>
+                    </div>
+                    <button type="button" class="vzorka" id="moravsky-muskat" aria-expanded="true" aria-controls="moravsky-muskat-popis" style="--i: 4">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Moravský muškát</span>
+                        <span class="druh">polosuché</span>
+                    </button>
+                    <div class="popis" id="moravsky-muskat-popis">
+                        <h4>Moravský muškát</h4>
+                        <p class="typ">Biele, polosuché</p>
+                        <p class="chut">Aromatická odroda s&nbsp;intenzívnou muškátovou vôňou a&nbsp;jemne sladkastou chuťou. Príjemne voňavé, pitné víno vhodné aj pre menej skúsených degustátorov.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Pikantné jedlá, ázijská kuchyňa, ovocné dezerty, výborne aj ako aperitív.</p>
+                    </div>
+                    <button type="button" class="vzorka" id="palava" aria-expanded="true" aria-controls="palava-popis" style="--i: 5">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Pálava</span>
+                        <span class="druh">polosuché</span>
+                    </button>
+                    <div class="popis" id="palava-popis">
+                        <h4>Pálava</h4>
+                        <p class="typ">Biele, polosuché</p>
+                        <p class="chut">Kríženie Tramínu červeného a&nbsp;Mülleru Thurgau. Aromatická odroda s&nbsp;výraznou vôňou ruží, korenia a&nbsp;medu. Plné, extraktívne víno s&nbsp;príjemnou zvyškovou sladkosťou.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Korenisté jedlá, ázijská kuchyňa, syry s&nbsp;modrou plesňou, husacia pečeň.</p>
+                    </div>
+                    <button type="button" class="vzorka" id="solaris-sladke" aria-expanded="true" aria-controls="solaris-sladke-popis" style="--i: 6">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Solaris</span>
+                        <span class="druh">sladké, 0,5 l</span>
+                    </button>
+                    <div class="popis" id="solaris-sladke-popis">
+                        <h4>Solaris</h4>
+                        <p class="typ">Biele, sladké, fľaša 0,5 l</p>
+                        <p class="chut">Neskorý zber so zvýšeným obsahom cukru. Víno s&nbsp;medovo-ovocnými tónmi, plné a&nbsp;harmonické. Bohatá chuť s&nbsp;dlhou sladkou dochuťou.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Dezerty, foie gras, modré syry, ovocné torty.</p>
+                    </div>
+                </section>
+                <section class="skupina ruzove" aria-labelledby="ruzove">
+                    <h3 id="ruzove">Ružové</h3>
+                    <button type="button" class="vzorka" id="cabernet-rose" aria-expanded="true" aria-controls="cabernet-rose-popis" style="--i: 0">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Cabernet Sauvignon rosé</span>
+                        <span class="druh">polosuché</span>
+                    </button>
+                    <div class="popis" id="cabernet-rose-popis">
+                        <h4>Cabernet Sauvignon rosé</h4>
+                        <p class="typ">Ružové, polosuché</p>
+                        <p class="chut">Ružové víno lososovej farby s&nbsp;príjemnou ovocnou vôňou po lesnom ovocí a&nbsp;jahodách. Svieže, ľahké a&nbsp;veľmi pitné víno s&nbsp;jemnou zvyškovou sladkosťou.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Ľahké letné jedlá, grilované mäso, šaláty, pizza.</p>
+                    </div>
+                    <button type="button" class="vzorka" id="frankovka-rose" aria-expanded="true" aria-controls="frankovka-rose-popis" style="--i: 1">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Frankovka modrá rosé</span>
+                        <span class="druh">sladké, 0,5 l</span>
+                    </button>
+                    <div class="popis" id="frankovka-rose-popis">
+                        <h4>Frankovka modrá rosé</h4>
+                        <p class="typ">Ružové, sladké, fľaša 0,5 l</p>
+                        <p class="chut">Sladké ružové víno z&nbsp;odrody Frankovka modrá. Jemná ovocná chuť s&nbsp;tónmi lesného ovocia a&nbsp;višní. Príjemne pitné víno vhodné aj pre tých, ktorí uprednostňujú sladšie vína.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Ovocné dezerty, jemné koláče, čokoládové pralinky.</p>
+                    </div>
+                    <button type="button" class="vzorka" id="iza-bella" aria-expanded="true" aria-controls="iza-bella-popis" style="--i: 2">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Iza-bella</span>
+                        <span class="druh">polosuché</span>
+                    </button>
+                    <div class="popis" id="iza-bella-popis">
+                        <h4>Iza-bella</h4>
+                        <p class="typ">Ružové, polosuché</p>
+                        <p class="chut">Cuvée z&nbsp;interspecifických odrôd vrátane odrody Izabela, podľa ktorej nesie aj svoj názov. Vyznačuje sa intenzívnou jahodovou vôňou, ktorá je jeho charakteristickým znakom. Veľmi obľúbené víno medzi našimi zákazníkmi.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Ľahké predjedlá, pikantné jedlá, grilované kuracie mäso, ovocné šaláty.</p>
+                    </div>
+                </section>
+                <section class="skupina cervene" aria-labelledby="cervene">
+                    <h3 id="cervene">Červené</h3>
+                    <button type="button" class="vzorka" id="cabernet-cervene" aria-expanded="true" aria-controls="cabernet-cervene-popis" style="--i: 0">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Cabernet Sauvignon</span>
+                        <span class="druh">suché</span>
+                    </button>
+                    <div class="popis" id="cabernet-cervene-popis">
+                        <h4>Cabernet Sauvignon</h4>
+                        <p class="typ">Červené, suché</p>
+                        <p class="chut">Plné červené víno s&nbsp;výraznou vôňou čierneho ríbezľa, papriky a&nbsp;korenia. Dlhšie vyzrievané, s&nbsp;jemnými tanínovými tónmi a&nbsp;zamatovou chuťou. Kráľ červených odrôd.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Hovädzie steaky, divina, tvrdé zrejúce syry, pečené jahňacie.</p>
+                    </div>
+                    <button type="button" class="vzorka" id="ruby-cabernet" aria-expanded="true" aria-controls="ruby-cabernet-popis" style="--i: 1">
+                        <span class="pohar" aria-hidden="true"><i></i></span>
+                        <span class="nazov">Ruby Cabernet</span>
+                        <span class="druh">polosladké</span>
+                    </button>
+                    <div class="popis" id="ruby-cabernet-popis">
+                        <h4>Ruby Cabernet</h4>
+                        <p class="typ">Červené, polosladké</p>
+                        <p class="chut">Fortifikované ťažké červené víno s&nbsp;vysokým obsahom alkoholu. Bohaté, extraktívne, s&nbsp;intenzívnou chuťou zrelého tmavého ovocia a&nbsp;korenín. Dlhá, zahrievajúca dochuť. Víno na meditáciu a&nbsp;špeciálne príležitosti.</p>
+                        <p class="jedlo"><b>Hodí sa k&nbsp;jedlu</b> Tmavá čokoláda, silné zrejúce syry, sušené ovocie, výborne aj ako digestív.</p>
+                    </div>
+                </section>
+                <p class="nakup">Víno si kúpite priamo u&nbsp;nás, po telefonickom dohovore. <a href="tel:+421905446150">+421 905 446 150</a></p>
             </div>
         </section>
 
-        <!-- Vinohrady Section -->
-        <section id="vinohrady" class="section-padding">
-            <div class="container">
-                <div class="section-header text-center mb-lg">
-                    <h2>Naše vinohrady</h2>
-                    <p>Základ našej práce a kvality</p>
+        <section class="vinohrady" id="vinohrady">
+            <div class="vinohrady-text">
+                <h2>Deväť hektárov na štyroch miestach</h2>
+                <div class="stlpec">
+                    <p>Základ našej práce je vinohrad. Už 15 rokov obrábame asi 9 hektárov viníc na štyroch miestach v&nbsp;Šenkviciach. Hrozno na víno máme z&nbsp;vlastných vinohradov a&nbsp;časť z&nbsp;neho aj predávame.</p>
+                    <p>Naše vinohrady sú v&nbsp;takzvanej integrovanej produkcii. Týmto prístupom chránime nielen prírodu, ale aj zdravie našich zákazníkov. Vďaka vlastnému pestovaniu vieme garantovať aj nízku hladinu histamínu v&nbsp;našich vínach.</p>
                 </div>
-                <div class="intro-grid">
-                    <div class="content-block">
-                        <h3>Integrovaná produkcia</h3>
-                        <p>Základ našej práce je vinohrad. Hrozno na vína máme z vlastných vinohradov, časť z neho aj
-                            predávame. Už 15 rokov obrábame cca <strong>9 hektárov viníc</strong> na štyroch miestach v
-                            Šenkviciach.</p>
-                        <p>Naše vinohrady sú v tzv. integrovanej produkcii. Čo to znamená?</p>
-                        <ul style="list-style-position: inside; margin-bottom: 20px; color: var(--color-text-light);">
-                            <li>Nepoužívame žiadne umelé hnojivo.</li>
-                            <li>Máme mechanickú plečku na obrábanie pôdy.</li>
-                            <li>Rady viniča máme zatrávnené špeciálnymi bylinami.</li>
-                            <li>Na ochranu viniča používame len prírodné prípravky, meď a síru (v limitovaných
-                                množstvách).</li>
-                        </ul>
-                        <p>Týmto prístupom chránime nielen prírodu, ale aj zdravie našich zákazníkov. Vďaka vlastnému
-                            pestovaniu vieme garantovať aj nízku hladinu histamínu v našich vínach.</p>
-                    </div>
-                    <div class="intro-image">
-                        <img src="assets/images/grape-detail.png" alt="Detail hrozna vo vinohrade"
-                            class="img-rounded shadow">
-                    </div>
+                <div class="stlpec">
+                    <h3>Čo znamená integrovaná produkcia</h3>
+                    <ul>
+                        <li>Nepoužívame žiadne umelé hnojivo.</li>
+                        <li>Pôdu obrábame mechanickou plečkou.</li>
+                        <li>Rady viniča máme zatrávnené špeciálnymi bylinami.</li>
+                        <li>Na ochranu viniča používame len prírodné prípravky, meď a&nbsp;síru, a&nbsp;to v&nbsp;limitovaných množstvách.</li>
+                    </ul>
                 </div>
             </div>
+            <figure>
+                <div class="mapa mapa-vinice">
+                    <div class="plocha">
+                        <img src="assets/mapa-vinice.svg" width="1920" height="860" loading="lazy" alt="Mapa okolia Šenkvíc s vinicami, železnicou, cestami a Šenkvickým hájom">
+                        <span class="obec" style="left: 53.4%; top: 30.5%">Šenkvice</span>
+                        <span class="obec" style="left: 7.6%; top: 6.5%">Vinosady</span>
+                        <span class="obec" style="left: 5.6%; top: 77%">Pezinok</span>
+                        <span class="les" style="left: 44.5%; top: 81%">Šenkvický háj</span>
+                        <span class="bod" style="left: 57%; top: 43.13%">naša pivnica</span>
+                    </div>
+                </div>
+                <figcaption>Čiarkované plochy sú všetky vinice v&nbsp;okolí, nielen naše. Mapa je nakreslená z&nbsp;údajov © prispievateľov <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</figcaption>
+            </figure>
         </section>
 
-        <!-- Vina Section -->
-        <section id="vina" class="section-padding bg-light">
-            <div class="container">
-                <div class="section-header text-center mb-lg">
-                    <h2>Naše vína</h2>
-                    <p>Široká paleta chutí zo Šenkvíc</p>
-                </div>
-
-                <div class="content-block text-center" style="max-width: 800px; margin: 0 auto 60px;">
-                    <p>V našom vinárstve nájdete širokú skladbu vín. Od ľahkých aromatických, až po dlhšie vyzrievajúce
-                        vína. Pri ich výrobe v plnej miere využívame modernú technológiu – riadené kvasenie, odkalenie,
-                        chladenie.</p>
-                </div>
-
-                <div class="wine-category">
-                    <h3>Biele vína</h3>
-                    <div class="wine-grid">
-                        <div class="wine-card" @click="openWine('muller')">
-                            <h4>Müller Thurgau</h4>
-                            <p class="wine-short-desc">Biele, suché. Ľahké víno s jemnou muškátovou vôňou.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('solaris-suche')">
-                            <h4>Solaris</h4>
-                            <p class="wine-short-desc">Biele, suché. Moderná odroda s výraznou ovocnou arómou.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('veltlin')">
-                            <h4>Veltlínske zelené</h4>
-                            <p class="wine-short-desc">Biele, suché. Klasika Malokarpatskej oblasti.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('rizling-vlassky')">
-                            <h4>Rizling vlašský</h4>
-                            <p class="wine-short-desc">Biele, suché. Jemné víno s príjemnou kyselinkou.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('moravsky-muskat')">
-                            <h4>Moravský Muškát</h4>
-                            <p class="wine-short-desc">Biele, polosuché. Aromatické víno s intenzívnou muškátovou vôňou.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('palava')">
-                            <h4>Pálava</h4>
-                            <p class="wine-short-desc">Biele, polosuché. Aromatické víno s vôňou ruží a korenia.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('solaris-sladke')">
-                            <h4>Solaris <span style="font-weight: 400; font-size: 0.85em;">(sladké, 0.5l)</span></h4>
-                            <p class="wine-short-desc">Biele, sladké. Neskorý zber s medovo-ovocnými tónmi.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="wine-category">
-                    <h3>Ružové vína</h3>
-                    <div class="wine-grid">
-                        <div class="wine-card" @click="openWine('cabernet-rose')">
-                            <h4>Cabernet Sauvignon rosé</h4>
-                            <p class="wine-short-desc">Ružové, polosuché. Svieže víno s ovocnou vôňou.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('frankovka-rose')">
-                            <h4>Frankovka modrá rosé <span style="font-weight: 400; font-size: 0.85em;">(sladké, 0.5l)</span></h4>
-                            <p class="wine-short-desc">Ružové, sladké. Jemné ovocné víno s príjemnou sladkosťou.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('iza-bella')">
-                            <h4>Iza-bella</h4>
-                            <p class="wine-short-desc">Ružové, polosuché. Cuvée s intenzívnou jahodovou vôňou.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="wine-category">
-                    <h3>Červené vína</h3>
-                    <div class="wine-grid">
-                        <div class="wine-card" @click="openWine('cabernet-cervene')">
-                            <h4>Cabernet Sauvignon</h4>
-                            <p class="wine-short-desc">Červené, suché. Plné víno s tónmi čierneho ríbezľa.</p>
-                        </div>
-                        <div class="wine-card" @click="openWine('ruby-cabernet')">
-                            <h4>Ruby Cabernet</h4>
-                            <p class="wine-short-desc">Červené, polosladké. Fortifikované ťažké víno s vysokým alkoholom.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Wine Detail Modal -->
-                <div class="wine-modal-overlay" x-show="selectedWine" x-transition:enter="modal-enter" x-transition:leave="modal-leave" @click="closeWine()" style="display: none;">
-                    <div class="wine-modal" @click.stop>
-                        <button class="wine-modal-close" @click="closeWine()">&times;</button>
-
-                        <div x-show="selectedWine === 'muller'">
-                            <h3>Müller Thurgau</h3>
-                            <p class="wine-modal-type">Biele, suché</p>
-                            <img src="assets/images/wine-glass.png" alt="Müller Thurgau" class="wine-modal-img">
-                            <p>Ľahké, nekomplikované víno s jemnou muškátovo-ovocnou vôňou. Má nižší obsah
-                                kyselín, vďaka čomu je veľmi harmonické a príjemne pitné.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Jednoduché úpravy
-                                hydiny, cestoviny, mäkké syry.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'solaris-suche'">
-                            <h3>Solaris</h3>
-                            <p class="wine-modal-type">Biele, suché</p>
-                            <img src="assets/images/wine-glass.png" alt="Solaris" class="wine-modal-img">
-                            <p>Moderná medziodrodová odroda s výraznou ovocnou arómou po citrusoch a tropickom ovocí.
-                                Svieže, minerálne víno s príjemnou chuťou. Odolná odroda pestovaná s minimálnym
-                                chemickým ošetrením.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Ryby, morské plody,
-                                ľahké šaláty, sushi.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'veltlin'">
-                            <h3>Veltlínske zelené</h3>
-                            <p class="wine-modal-type">Biele, suché</p>
-                            <img src="assets/images/wine-glass.png" alt="Veltlínske zelené" class="wine-modal-img">
-                            <p>Klasika Malokarpatskej oblasti. Víno žltozelenej farby, vo vôni dominujú tóny
-                                mandlí a lipového kvetu. Chuť je korenistá, plná a svieža.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Tradičné slovenské
-                                jedlá, bravčové mäso, hydina.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'rizling-vlassky'">
-                            <h3>Rizling vlašský</h3>
-                            <p class="wine-modal-type">Biele, suché</p>
-                            <img src="assets/images/wine-glass.png" alt="Rizling vlašský" class="wine-modal-img">
-                            <p>Víno s jemnou kvetinovou vôňou a sviežou chuťou s typickou odrodovou
-                                kyselinkou. Veľmi obľúbené a pitné víno.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Studené predjedlá,
-                                ryby, zeleninové šaláty.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'moravsky-muskat'">
-                            <h3>Moravský Muškát</h3>
-                            <p class="wine-modal-type">Biele, polosuché</p>
-                            <img src="assets/images/wine-glass.png" alt="Moravský Muškát" class="wine-modal-img">
-                            <p>Aromatická odroda s intenzívnou muškátovou vôňou a jemne sladkastou chuťou.
-                                Príjemne voňavé, pitné víno vhodné aj pre menej skúsených degustátorov.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Pikantné jedlá,
-                                ázijská kuchyňa, ovocné dezerty, výborne aj ako aperitív.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'palava'">
-                            <h3>Pálava</h3>
-                            <p class="wine-modal-type">Biele, polosuché</p>
-                            <img src="assets/images/wine-glass.png" alt="Pálava" class="wine-modal-img">
-                            <p>Kríženie Tramínu červeného a Mülleru Thurgau. Aromatická odroda s výraznou
-                                vôňou ruží, korenia a medu. Plné, extraktívne víno s príjemnou
-                                zvyškovou sladkosťou.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Korenisté jedlá,
-                                ázijská kuchyňa, syry s modrou plesňou, husacia pečeň.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'solaris-sladke'">
-                            <h3>Solaris <span style="font-weight: 400; font-size: 0.85em;">(sladké, 0.5l)</span></h3>
-                            <p class="wine-modal-type">Biele, sladké</p>
-                            <img src="assets/images/wine-glass.png" alt="Solaris sladké" class="wine-modal-img">
-                            <p>Neskorý zber so zvýšeným obsahom cukru. Víno s medovo-ovocnými tónmi,
-                                plné a harmonické. Bohatá chuť s dlhou sladkou dochuťou.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Dezerty,
-                                foie gras, modré syry, ovocné torty.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'cabernet-rose'">
-                            <h3>Cabernet Sauvignon rosé</h3>
-                            <p class="wine-modal-type">Ružové, polosuché</p>
-                            <img src="assets/images/wine-glass.png" alt="Cabernet Sauvignon rosé" class="wine-modal-img">
-                            <p>Ružové víno lososovej farby s príjemnou ovocnou vôňou po lesnom ovocí
-                                a jahodách. Svieže, ľahké a veľmi pitné víno s jemnou zvyškovou
-                                sladkosťou.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Ľahké letné jedlá,
-                                grilované mäso, šaláty, pizza.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'frankovka-rose'">
-                            <h3>Frankovka modrá rosé <span style="font-weight: 400; font-size: 0.85em;">(sladké, 0.5l)</span></h3>
-                            <p class="wine-modal-type">Ružové, sladké</p>
-                            <img src="assets/images/wine-glass.png" alt="Frankovka modrá rosé" class="wine-modal-img">
-                            <p>Sladké ružové víno z odrody Frankovka modrá. Jemná ovocná chuť
-                                s tónmi lesného ovocia a višní. Príjemne pitné víno vhodné
-                                aj pre tých, ktorí uprednostňujú sladšie vína.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Ovocné dezerty,
-                                jemné koláče, čokoládové pralinky.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'iza-bella'">
-                            <h3>Iza-bella</h3>
-                            <p class="wine-modal-type">Ružové, polosuché</p>
-                            <img src="assets/images/wine-glass.png" alt="Iza-bella" class="wine-modal-img">
-                            <p>Cuvée z interspecifických odrôd, vrátane odrody Izabela, podľa ktorej
-                                nesie aj svoj názov. Vyznačuje sa intenzívnou jahodovou vôňou,
-                                ktorá je jeho charakteristickým znakom. Veľmi obľúbené víno
-                                medzi našimi zákazníkmi.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Ľahké predjedlá,
-                                pikantné jedlá, grilované kuracie mäso, ovocné šaláty.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'cabernet-cervene'">
-                            <h3>Cabernet Sauvignon</h3>
-                            <p class="wine-modal-type">Červené, suché</p>
-                            <img src="assets/images/wine-glass.png" alt="Cabernet Sauvignon" class="wine-modal-img">
-                            <p>Plné červené víno s výraznou vôňou čierneho ríbezľa, papriky a korenia.
-                                Dlhšie vyzrievané, s jemnými tanínovými tónmi a zamatovou chuťou.
-                                Kráľ červených odrôd.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Hovädzie steaky,
-                                divina, tvrdé zrejúce syry, pečené jahňacie.</p>
-                        </div>
-
-                        <div x-show="selectedWine === 'ruby-cabernet'">
-                            <h3>Ruby Cabernet</h3>
-                            <p class="wine-modal-type">Červené, polosladké</p>
-                            <img src="assets/images/wine-glass.png" alt="Ruby Cabernet" class="wine-modal-img">
-                            <p>Fortifikované ťažké červené víno s vysokým obsahom alkoholu. Bohaté,
-                                extraktívne, s intenzívnou chuťou zrelého tmavého ovocia a korenín.
-                                Dlhá, zahrievajúca dochuť. Víno na meditáciu a špeciálne príležitosti.</p>
-                            <p class="food-pairing"><strong>Hodí sa k jedlu:</strong> Tmavá čokoláda,
-                                silné zrejúce syry, sušené ovocie, výborne aj ako digestív.</p>
-                        </div>
-                    </div>
+        <section class="pivnica" id="pivnica">
+            <div class="pivnica-text">
+                <h2>Zbierame ručne, plníme sami</h2>
+                <div class="stlpec">
+                    <p>Mušty ošetrujeme len bentonitom, čo je íl, ktorý mušt vyčistí. V&nbsp;plnej miere využívame modernú technológiu: riadené kvasenie, odkalenie a&nbsp;chladenie. Hotové víno sterilne plníme na vlastnej plničke.</p>
+                    <p>Za rok je to asi 20 až 30 tisíc fliaš. Tu sú všetky, jedna bodka je jedna fľaša.</p>
                 </div>
             </div>
+            <figure>
+                <canvas id="flase" role="img" aria-label="Pole tridsaťtisíc bodiek. Dvadsaťtisíc je svetlých a desaťtisíc tmavších."></canvas>
+                <figcaption><span class="svetla">20 000 fliaš</span> <span class="tmava">ďalších 10 000, podľa roka</span></figcaption>
+            </figure>
         </section>
 
-        <!-- Kontakt Section -->
-        <section id="kontakt" class="section-padding">
-            <div class="container">
-                <div class="section-header text-center mb-lg">
-                    <h2>Kontakt</h2>
-                    <p>Zastavte sa u nás na pohárik</p>
-                </div>
-
-                <!-- Success Message -->
-                <div x-show="formSuccess" class="form-success" x-transition>
-                    <h4>✓ Dotaz bol úspešne odoslaný!</h4>
-                    <p>Ďakujeme za vašu správu. Čoskoro sa vám ozveme.</p>
-                </div>
-
-                <!-- Error Message -->
-                <div x-show="formError" class="form-error" x-transition>
-                    <h4>✗ Nastala chyba pri odosielaní</h4>
-                    <p>Skúste to prosím znova alebo nás kontaktujte telefonicky.</p>
-                </div>
-
-                <div class="contact-grid">
-                    <div class="contact-info">
-                        <div class="contact-info-box shadow">
-                            <div class="contact-item">
-                                <h3>Adresa</h3>
-                                <p><a href="https://www.google.com/maps/search/?api=1&query=48.29820,17.3496664"
-                                        target="_blank" rel="noopener noreferrer">Ing. Marián Bočko -
-                                        Vinárstvo<br>Družstevná 49<br>900 81 Šenkvice</a></p>
-                            </div>
-                            <div class="contact-item">
-                                <h3>Telefón</h3>
-                                <p><a href="tel:+421905446150">+421 905 446 150</a></p>
-                            </div>
-                            <div class="contact-item">
-                                <h3>E-mail</h3>
-                                <p><a href="mailto:vino@mbocko.sk">vino@mbocko.sk</a></p>
-                            </div>
-                            <div class="contact-item">
-                                <h3>Otváracie hodiny</h3>
-                                <p>Degustácie a nákup vína po telefonickom dohovore.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="contact-form">
-                        <div class="content-block">
-                            <h3>Napíšte nám</h3>
-                            <p>Máte záujem o ochutnávku alebo objednávku vína? Napíšte nám.</p>
-                        </div>
-
-                        <!-- Contact Form -->
-                        <form @submit.prevent="submitForm">
-                            <div class="form-group">
-                                <label for="name">Meno a Priezvisko</label>
-                                <input type="text" id="name" name="name" class="form-control" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="email">E-mail</label>
-                                <input type="email" id="email" name="email" class="form-control" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="message">Správa</label>
-                                <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary" :disabled="formSubmitting" x-text="formSubmitting ? 'Odosielam...' : 'Odoslať správu'"></button>
-                        </form>
-                    </div>
-                </div>
-
-                <div class="map-container shadow" id="map">
-                    <!-- Leaflet Map will be rendered here -->
-                </div>
+        <section class="degustacie" id="degustacie">
+            <h2>Príďte ochutnať</h2>
+            <div class="stlpec">
+                <p>Degustácie robíme priamo vo vinárstve. Pre väčšie skupiny, 20 až 30 ľudí, máme neďaleko degustačnú miestnosť. K&nbsp;degustácii sa dá objednať aj jedlo.</p>
+                <p>Stretnúť nás môžete aj na tradičných podujatiach v&nbsp;Šenkviciach a&nbsp;na Malokarpatskej vínnej ceste.</p>
             </div>
+            <p class="telefon">Na degustácii aj nákupe vína sa dohodneme telefonicky.
+                <a href="tel:+421905446150">+421 905 446 150</a></p>
         </section>
 
+        <section class="kontakt" id="kontakt">
+            <div class="mapa mapa-obec">
+                <div class="plocha">
+                    <img src="assets/mapa-obec.svg" width="1200" height="900" loading="lazy" alt="Mapa ulíc v Šenkviciach, vinárstvo je na Družstevnej 49">
+                    <span class="ulica" style="left: 41.5%; top: 34.6%; --uhol: 27deg">Družstevná</span>
+                    <span class="ulica" style="left: 43.4%; top: 59.6%; --uhol: 27deg">Chorvátska</span>
+                    <span class="ulica" style="left: 46%; top: 76.2%; --uhol: 34deg">Vinohradská</span>
+                    <span class="ulica" style="left: 56%; top: 23%; --uhol: 32deg">Nádražná</span>
+                    <span class="obec" style="left: 43.6%; top: 12.4%">Železničná stanica</span>
+                    <span class="bod" style="left: 59.71%; top: 51.77%">Družstevná 49</span>
+                </div>
+                <p class="mapa-zdroj">© prispievatelia <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></p>
+            </div>
+
+            <div class="kontakt-udaje">
+                <h2>Kontakt</h2>
+                <address>
+                    <p>Ing. Marián Bočko – Vinárstvo<br>Družstevná 49<br>900 81 Šenkvice<br>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=48.29820,17.3496664" target="_blank" rel="noopener noreferrer">Otvoriť v&nbsp;Mapách Google</a></p>
+                    <p><a href="tel:+421905446150">+421 905 446 150</a><br>
+                        <a href="mailto:vino@mbocko.sk">vino@mbocko.sk</a></p>
+                </address>
+                <p>Degustácie a&nbsp;nákup vína po telefonickom dohovore.</p>
+            </div>
+
+            <form class="formular" id="formular" action="https://formspree.io/f/xrbjnjzr" method="POST">
+                <h3>Napíšte nám</h3>
+                <p>Máte záujem o&nbsp;ochutnávku alebo si chcete objednať víno?</p>
+                <div class="pole">
+                    <label for="name">Meno a&nbsp;priezvisko</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="pole">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="pole siroke">
+                    <label for="message">Správa</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button class="tlacidlo" type="submit">Odoslať správu</button>
+                <div class="stav" id="stav" role="status" tabindex="-1"></div>
+            </form>
+        </section>
     </main>
 
-    <footer>
-        <div class="container text-center">
-            <p>&copy; 2026 Vinárstvo BOČKO</p>
-        </div>
+    <footer class="pata">
+        <p>© 2026 Vinárstvo BOČKO, Družstevná 49, Šenkvice</p>
+        <p><a href="https://www.facebook.com/vinobocko" target="_blank" rel="noopener noreferrer">Facebook</a> <a href="#domov">Späť hore</a></p>
     </footer>
-
-    <script src="js/main.js?v=8"></script>
 </body>
 
 </html>

@@ -1,648 +1,263 @@
+/* Písmo: Grenze (Omnibus-Type), SIL OFL, licencia v assets/fonts/OFL.txt */
+@font-face { font-family: Grenze; font-weight: 400; font-display: swap; src: url(../assets/fonts/grenze-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+100-130, U+132-151, U+154-2C5, U+2C7-2D9, U+1E00-1EFF, U+20A0-20AB, U+20AD-20BF; }
+@font-face { font-family: Grenze; font-weight: 400; font-display: swap; src: url(../assets/fonts/grenze-latin-400-normal.woff2) format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: Grenze; font-weight: 600; font-display: swap; src: url(../assets/fonts/grenze-latin-ext-600-normal.woff2) format("woff2"); unicode-range: U+100-130, U+132-151, U+154-2C5, U+2C7-2D9, U+1E00-1EFF, U+20A0-20AB, U+20AD-20BF; }
+@font-face { font-family: Grenze; font-weight: 600; font-display: swap; src: url(../assets/fonts/grenze-latin-600-normal.woff2) format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+
+/* Farby sú odobraté z portrétu: zimná obloha, bunda, červený popruh, žltá košeľa */
 :root {
-    /* Color Palette - Warm & Minimalist */
-    --color-primary: #722F37;
-    /* Merlot / Wine Red */
-    --color-secondary: #D4C4A8;
-    /* Warm Beige / Gold-ish */
-    --color-bg: #F9F8F6;
-    /* Off-white / Cream */
-    --color-text-main: #2C2C2C;
-    /* Soft Black */
-    --color-text-light: #666666;
-    --color-accent: #8da399;
-    /* Sage Green - subtle nature touch */
-
-    /* Typography */
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Lato', sans-serif;
-
-    /* Spacing */
-    --spacing-sm: 0.5rem;
-    --spacing-md: 1rem;
-    --spacing-lg: 2rem;
-    --spacing-xl: 4rem;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
-    /* Offset for sticky header */
-}
-
-body {
-    font-family: var(--font-body);
-    background-color: var(--color-bg);
-    color: var(--color-text-main);
-    line-height: 1.6;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    font-family: var(--font-heading);
-    color: var(--color-primary);
-    margin-bottom: var(--spacing-md);
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
-
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 var(--spacing-md);
-}
-
-/* Utility Classes */
-.text-center {
-    text-align: center;
-}
-
-.mt-md {
-    margin-top: var(--spacing-md);
-}
-
-.mt-lg {
-    margin-top: var(--spacing-lg);
-}
-
-.mb-lg {
-    margin-bottom: var(--spacing-lg);
-}
-
-.section-padding {
-    padding: var(--spacing-xl) 0;
-}
-
-.img-rounded {
-    border-radius: 8px;
-}
-
-.shadow {
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-}
-
-.bg-light {
-    background-color: #fff;
-}
-
-/* Buttons */
-.btn {
-    display: inline-block;
-    padding: 12px 30px;
-    text-decoration: none;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    border-radius: 4px;
-    transition: all 0.3s ease;
-    font-size: 0.9rem;
-}
-
-.btn-primary {
-    background-color: var(--color-primary);
-    color: #fff;
-    border: 2px solid var(--color-primary);
-}
-
-.btn-primary:hover {
-    background-color: #fff;
-    color: var(--color-primary);
-}
-
-.btn-secondary {
-    background-color: transparent;
-    color: var(--color-text-main);
-    border: 2px solid var(--color-secondary);
-}
-
-.btn-secondary:hover {
-    background-color: var(--color-secondary);
-    color: #fff;
-}
-
-/* Header & Nav */
-.main-header {
-    background-color: #fff;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    padding: 15px 0;
-}
-
-.header-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo-img {
-    height: 60px;
-    width: auto;
-}
-
-.main-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 30px;
-}
-
-.main-nav a {
-    text-decoration: none;
-    color: var(--color-text-main);
-    font-weight: 400;
-    text-transform: uppercase;
-    font-size: 0.9rem;
-    letter-spacing: 1px;
-    transition: color 0.3s;
-}
-
-.main-nav a:hover,
-.main-nav a.active {
-    color: var(--color-primary);
-}
-
-/* Mobile Menu Toggle */
-.mobile-menu-toggle {
-    display: none;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 30px;
-    height: 21px;
-    cursor: pointer;
-}
-
-.mobile-menu-toggle span {
-    display: block;
-    height: 3px;
-    width: 100%;
-    background-color: var(--color-primary);
-    border-radius: 3px;
-    transition: all 0.3s ease;
-}
-
-/* Mobile Menu Active State */
-.mobile-menu-toggle.active span:nth-child(1) {
-    transform: translateY(9px) rotate(45deg);
-}
-
-.mobile-menu-toggle.active span:nth-child(2) {
-    opacity: 0;
-}
-
-.mobile-menu-toggle.active span:nth-child(3) {
-    transform: translateY(-9px) rotate(-45deg);
-}
-
-/* Hero Section */
-.hero {
-    position: relative;
-    height: 80vh;
-    min-height: 500px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-.hero-bg {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -2;
-}
-
-.hero-bg img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.hero-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.3);
-    z-index: -1;
-}
-
-.hero-content {
-    color: #fff;
-    max-width: 800px;
-}
-
-.hero-title {
-    font-size: 3.5rem;
-    color: #fff;
-    margin-bottom: 20px;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-}
-
-.hero-subtitle {
-    font-size: 1.2rem;
-    margin-bottom: 40px;
-    font-weight: 300;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
-}
-
-/* Intro Section */
-.intro-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-    align-items: center;
-}
-
-.intro-text h2 {
-    font-size: 2.5rem;
-    margin-bottom: 20px;
-}
-
-.intro-text p {
-    color: var(--color-text-light);
-    font-size: 1.1rem;
-    margin-bottom: 20px;
-}
-
-/* Section Header */
-.section-header h2 {
-    font-size: 2.5rem;
-    margin-bottom: 10px;
-}
-
-.section-header p {
-    font-size: 1.2rem;
-    color: var(--color-text-light);
-    font-weight: 300;
-}
-
-/* Content Sections */
-.content-block {
-    margin-bottom: 40px;
-}
-
-.content-block h2,
-.content-block h3 {
-    font-size: 2rem;
-    margin-bottom: 20px;
-    color: var(--color-primary);
-}
-
-.content-block p {
-    margin-bottom: 15px;
-    color: var(--color-text-light);
-}
-
-/* Wine Grid */
-.wine-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 30px;
-    margin-top: 40px;
-}
-
-.wine-card {
-    background: #fff;
-    border: 1px solid #eee;
-    padding: 30px;
-    text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    cursor: pointer;
-    /* Indicate clickability */
-    position: relative;
-    overflow: hidden;
-}
-
-.wine-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-}
-
-.wine-card h3,
-.wine-card h4 {
-    font-size: 1.5rem;
-    margin-bottom: 10px;
-    color: var(--color-primary);
-}
-
-.wine-card p.wine-short-desc {
-    color: var(--color-text-light);
-    font-size: 0.95rem;
-    margin-bottom: 0;
-    /* Remove margin when collapsed */
-}
-
-/* Wine Detail Modal */
-.wine-modal-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.6);
-    z-index: 200;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-}
-
-.wine-modal {
-    background: #fff;
-    border-radius: 12px;
-    padding: 40px;
-    max-width: 520px;
-    width: 100%;
-    max-height: 85vh;
-    overflow-y: auto;
-    position: relative;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-    text-align: center;
-}
-
-.wine-modal h3 {
-    font-size: 1.8rem;
-    margin-bottom: 5px;
-    color: var(--color-primary);
-}
-
-.wine-modal-type {
-    font-size: 0.95rem;
-    color: var(--color-text-light);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 20px;
-    font-weight: 300;
-}
-
-.wine-modal-img {
-    width: 80px;
-    height: auto;
-    margin: 0 auto 25px;
-}
-
-.wine-modal p {
-    font-size: 1rem;
-    line-height: 1.7;
-    color: var(--color-text-main);
-    margin-bottom: 15px;
-    text-align: left;
-}
-
-.wine-modal .food-pairing {
-    font-size: 0.9rem;
-    color: var(--color-text-light);
-    font-style: italic;
-    border-top: 1px solid #eee;
-    padding-top: 15px;
-    margin-top: 5px;
-}
-
-.wine-modal-close {
-    position: absolute;
-    top: 12px;
-    right: 16px;
-    background: none;
-    border: none;
-    font-size: 2rem;
-    color: var(--color-text-light);
-    cursor: pointer;
-    line-height: 1;
-    padding: 0;
-    transition: color 0.2s;
-}
-
-.wine-modal-close:hover {
-    color: var(--color-primary);
-}
-
-.wine-category {
-    margin-bottom: 60px;
-}
-
-.wine-category h3 {
-    text-align: center;
-    font-size: 2.2rem;
-    margin-bottom: 30px;
-    position: relative;
-    display: inline-block;
-    left: 50%;
-    transform: translateX(-50%);
-}
-
-.wine-category h3::after {
-    gap: 60px;
-    margin-bottom: 60px;
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-    align-items: start;
-    margin-bottom: 60px;
-}
-
-.contact-info-box {
-    background: #fff;
-    padding: 40px;
-    border-radius: 8px;
-    height: 100%;
-}
-
-.contact-item {
-    margin-bottom: 30px;
-}
-
-.contact-item:last-child {
-    margin-bottom: 0;
-}
-
-.contact-item h3 {
-    font-size: 1.2rem;
-    margin-bottom: 10px;
-    color: var(--color-primary);
-}
-
-.contact-item p,
-.contact-item a {
-    font-size: 1.1rem;
-    color: var(--color-text-main);
-    text-decoration: none;
-    transition: color 0.3s;
-}
-
-.contact-item a:hover {
-    color: var(--color-primary);
-}
-
-.form-group {
-    margin-bottom: 20px;
-}
-
-.form-group label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: 700;
-    font-size: 0.9rem;
-}
-
-.form-control {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    font-family: var(--font-body);
-    font-size: 1rem;
-}
-
-.form-control:focus {
-    outline: none;
-    border-color: var(--color-primary);
-}
-
-textarea.form-control {
-    resize: vertical;
-}
-
-.map-container {
-    height: 400px;
-    border-radius: 8px;
-    overflow: hidden;
-    position: relative;
-    z-index: 1;
-}
-
-/* Footer */
-footer {
-    background-color: var(--color-primary);
-    color: #fff;
-    padding: 40px 0;
-    margin-top: 60px;
-}
-
-/* Responsive Styles */
-@media (max-width: 992px) {
-
-    .intro-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .intro-image {
-        order: -1;
-    }
-
-    .hero-title {
-        font-size: 2.8rem;
-    }
-}
-
-@media (max-width: 768px) {
-    .main-nav {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: #fff;
-        padding: 20px 0;
-        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
-        text-align: center;
-    }
-
-    .main-nav.active {
-        display: block;
-    }
-
-    .main-nav ul {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .mobile-menu-toggle {
-        display: flex;
-    }
-
-    .hero-title {
-        font-size: 2.2rem;
-    }
-
-    .section-header h2 {
-        font-size: 2rem;
-    }
-}
-
-/* ======================
-   Form Success & Error Messages
-   ====================== */
-.form-success {
-    background-color: #d4edda;
-    border: 2px solid #28a745;
-    border-radius: 8px;
-    padding: 30px;
-    margin: 0 auto 40px;
-    text-align: center;
-    max-width: 600px;
-}
-
-.form-success h4 {
-    color: #155724;
-    margin-bottom: 10px;
-    font-size: 1.3rem;
-    font-family: var(--font-heading);
-}
-
-.form-success p {
-    color: #155724;
-    margin: 0;
-    font-size: 1rem;
-}
-
-.form-error {
-    background-color: #f8d7da;
-    border: 2px solid #dc3545;
-    border-radius: 8px;
-    padding: 30px;
-    margin: 0 auto 40px;
-    text-align: center;
-    max-width: 600px;
-}
-
-.form-error h4 {
-    color: #721c24;
-    margin-bottom: 10px;
-    font-size: 1.3rem;
-    font-family: var(--font-heading);
-}
-
-.form-error p {
-    color: #721c24;
-    margin: 0;
-    font-size: 1rem;
-}
-
-/* Button loading state */
-.btn-primary:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
+    --obloha: #c1c7d3;
+    --mrak: #dfe3ea;
+    --papier: #f6f7f9;
+    --bunda: #17181f;
+    --text: #1c1e27;
+    --tlmeny: #4d5262;
+    --popruh: #9c2429;
+    --kosela: #dcae63;
+    --linka: #7b8294;
+    --sirka: 84rem;
+    --okraj: max(clamp(1.25rem, 5vw, 6rem), (100vw - var(--sirka)) / 2);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; color-scheme: light; }
+body { background: var(--papier); color: var(--text); font: 400 1.3125rem/1.42 Grenze, Georgia, serif; font-variant-numeric: lining-nums; overflow-wrap: break-word; }
+h1, h2, h3, h4 { font-weight: 600; line-height: 1; text-wrap: balance; }
+h2 { font-size: clamp(2.6rem, 1.6rem + 3.6vw, 5rem); line-height: .94; letter-spacing: -.01em; }
+p { text-wrap: pretty; }
+a { color: inherit; text-decoration-thickness: .07em; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .14em; }
+a[href^="tel:"] { white-space: nowrap; }
+img, svg, canvas { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--popruh); outline-offset: 4px; border-radius: 2px; }
+.stlpec > * + * { margin-top: .85em; }
+
+.preskocit { position: absolute; left: 1rem; top: -5rem; z-index: 5; padding: .5rem 1rem; background: var(--bunda); color: #fff; }
+.preskocit:focus { top: 1rem; }
+
+.tlacidlo { display: inline-block; padding: .62em 1.15em .7em; border: 0; border-radius: 3px; background: var(--popruh); color: #fff; font: 600 1.3125rem/1.1 Grenze, Georgia, serif; font-variant-numeric: lining-nums; text-decoration: none; cursor: pointer; transition: background-color .15s; }
+.tlacidlo:hover { background: #7c1a1f; }
+
+/* Úvod: obloha pokračuje v rovnakých farbách, aké má fotka na okrajoch */
+.uvod {
+    --foto: clamp(34rem, 53vw, 62rem);
+    --v: calc(var(--foto) * .77);
+    position: relative; isolation: isolate; overflow: hidden;
+    display: grid; grid-template: auto 1fr / minmax(0, 1fr); min-height: clamp(38rem, 94vh, 58rem);
+    background: linear-gradient(to top, #6f686f 0, #6f686f calc(var(--v) * .015), #827c86 calc(var(--v) * .09), #9998a5 calc(var(--v) * .145), #b7bbc7 calc(var(--v) * .2), #c7cbd6 calc(var(--v) * .253), #c6cad5 calc(var(--v) * .307), #c5c9d4 calc(var(--v) * .372), #c1c7d3 calc(var(--v) * .48), #c0c6d2 calc(var(--v) * .74), #bdc5d2 calc(var(--v) * .87), #bbc3d0 var(--v));
+}
+.uvod::before {
+    content: ""; position: absolute; inset: 0 0 0 auto; z-index: -2; width: calc(var(--foto) * .8);
+    background: linear-gradient(to top, #847d83 0, #847d83 calc(var(--v) * .015), #777174 calc(var(--v) * .09), #7e777e calc(var(--v) * .145), #95929b calc(var(--v) * .2), #b3b5c1 calc(var(--v) * .253), #c5c9d4 calc(var(--v) * .307), #c7cbd6 calc(var(--v) * .372), #c4c8d4 calc(var(--v) * .48), #c1c7d3 calc(var(--v) * .74), #bfc5d2 calc(var(--v) * .87), #bdc5d2 var(--v));
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 70%); mask-image: linear-gradient(to right, transparent, #000 70%);
+}
+/* svetlejší stred oblohy nad fotkou, aby jej horný okraj nebolo vidno */
+.uvod::after {
+    content: ""; position: absolute; right: 0; bottom: calc(var(--v) * .94); z-index: -2; width: var(--foto); height: calc(var(--v) * .6);
+    background: linear-gradient(to right, #bbc3d0, #bec6d3 10%, #c3c9d5 20%, #c8ceda 30%, #c9cfdb 36%, #c9cfdb 65%, #c5cbd7 75%, #c1c8d5 85%, #bec4d2 95%, #bdc5d2);
+    -webkit-mask: linear-gradient(to top, #000 12%, transparent); mask: linear-gradient(to top, #000 12%, transparent);
+}
+.hlavicka { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem 2.5rem; padding: 1.4rem var(--okraj) 0; }
+.znacka { display: block; }
+.logo { width: 13.5rem; height: auto; color: var(--text); }
+.hlavicka nav { display: flex; flex-wrap: wrap; gap: .3rem 1.7rem; padding-bottom: .9rem; font-size: 1.3125rem; }
+.hlavicka nav a { padding: .25rem 0; text-decoration: none; }
+.hlavicka nav a:hover { text-decoration: underline; text-decoration-color: var(--popruh); text-decoration-thickness: .12em; }
+.uvod-text { align-self: center; width: 50vw; padding: 2rem 0 7rem var(--okraj); }
+h1 { font-size: clamp(3rem, 1rem + 4.7vw, 6.4rem); line-height: .9; letter-spacing: -.015em; }
+.uvod-text > p { max-width: 32rem; margin-top: 1.5rem; font-size: 1.4375rem; }
+.volby { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.8rem; }
+.odkaz { font-weight: 600; }
+.portret { position: absolute; right: 0; bottom: 0; z-index: -1; width: var(--foto); }
+.portret img {
+    width: 100%; height: auto;
+    -webkit-mask: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 4%); -webkit-mask-composite: source-in;
+    mask: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent) intersect, linear-gradient(to bottom, transparent, #000 4%);
+}
+
+/* Príbeh */
+.pribeh { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2.5rem 1.5rem; padding: clamp(4.5rem, 9vw, 9rem) var(--okraj); background: var(--bunda); color: #eceef3; }
+.pribeh h2 { grid-column: 1 / 4; font-size: 1.75rem; line-height: 1.1; color: var(--kosela); padding-top: .55rem; }
+.pribeh .velky { grid-column: 4 / -1; max-width: 25em; font-size: clamp(1.9rem, 1.1rem + 2.6vw, 3.6rem); line-height: 1.08; font-weight: 600; letter-spacing: -.01em; }
+.pribeh .stlpec { grid-column: 4 / 10; max-width: 34rem; color: #c9cdd8; }
+
+/* Vína: poháre na degustačnom prestieraní pri pohľade zhora */
+.vina { padding: clamp(4.5rem, 8vw, 8rem) var(--okraj); }
+.vina > * { max-width: var(--sirka); margin-inline: auto; }
+.vina-uvod { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.2rem 4rem; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.vina-uvod p { max-width: 31rem; }
+.skupina { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: dense; column-gap: clamp(.4rem, 1vw, 1.2rem); margin-bottom: 2.2rem; }
+.skupina h3 { grid-column: 1 / -1; padding-bottom: .4rem; border-bottom: 1.5px solid var(--text); font-size: 1.5rem; }
+.vzorka { display: flex; flex-direction: column; align-items: center; padding: 1rem 0 1.1rem; border: 0; background: none; color: inherit; font: inherit; line-height: 1.08; text-align: center; cursor: pointer; }
+.nazov { margin-top: .75rem; font-weight: 600; font-size: 1.25rem; text-wrap: balance; }
+.druh { margin-top: .25rem; font-size: 1.125rem; color: var(--tlmeny); }
+.vzorka:hover .nazov, .vzorka[aria-expanded="true"] .nazov { text-decoration: underline; text-decoration-color: var(--popruh); text-decoration-thickness: .12em; text-underline-offset: .18em; }
+
+.pohar { position: relative; display: block; width: min(100%, 9.5rem); aspect-ratio: 1; }
+/* tieň pohára a svetlo, ktoré cezeň prešlo */
+.pohar::before { content: ""; position: absolute; inset: 9% -9% -9% 9%; border-radius: 50%; filter: blur(5px); background:
+    radial-gradient(ellipse 34% 26% at 66% 68%, color-mix(in oklab, var(--w), #fff 38%) 0 25%, transparent 100%),
+    radial-gradient(circle, color-mix(in oklab, var(--w), transparent 38%) 0 42%, color-mix(in oklab, var(--w), #262a38 45%) 58%, transparent 70%);
+    opacity: .55; transition: opacity .25s, transform .25s; }
+.pohar::after { content: ""; position: absolute; inset: 5%; border-radius: 50%; border: 1.5px solid rgb(28 30 39 / .5); background:
+    radial-gradient(circle, transparent 0 61%, rgb(255 255 255 / .55) 67%, rgb(255 255 255 / .12) 69%, transparent 71%),
+    conic-gradient(from 288deg, transparent 0 4%, rgb(255 255 255 / .85) 9% 13%, transparent 19% 54%, rgb(255 255 255 / .5) 60% 63%, transparent 69%);
+    -webkit-mask: radial-gradient(circle, transparent 0 59%, #000 60%); mask: radial-gradient(circle, transparent 0 59%, #000 60%); }
+.pohar i { position: absolute; inset: 17%; border-radius: 50%; background:
+    radial-gradient(ellipse 22% 13% at 33% 27%, rgb(255 255 255 / .8), rgb(255 255 255 / 0) 100%),
+    radial-gradient(circle at 60% 62%, transparent 0 30%, var(--d) 100%),
+    var(--w);
+    box-shadow: inset 0 0 0 1.5px var(--h), inset 0 0 0 3px color-mix(in oklab, var(--w), #fff 45%); transition: transform .25s; }
+.vzorka:hover .pohar::before, .vzorka[aria-expanded="true"] .pohar::before { opacity: .95; transform: translate(3%, 3%) scale(1.04); }
+.vzorka:active .pohar i { transform: scale(.97); }
+
+.popis { grid-column: 1 / -1; display: grid; gap: .7rem 3rem; margin-bottom: 1.4rem; padding: 1.4rem 1.4rem 1.6rem; border-radius: 3px; background: color-mix(in oklab, var(--w), var(--papier) 78%); }
+.popis[hidden] { display: none; }
+.popis h4 { font-size: 2.1rem; }
+.popis .typ { color: var(--tlmeny); }
+.popis .chut { max-width: 36rem; }
+.popis .jedlo { max-width: 24rem; }
+.popis b { display: block; font-weight: 600; }
+.nakup { padding-top: 1rem; }
+.nakup a { display: block; font-weight: 600; }
+
+/* farba vína, hlbší tón k okraju, linka hladiny */
+#muller, #muller-popis { --w: #ece397; --d: #d6cb6a; --h: #b3a748; }
+#solaris-suche, #solaris-suche-popis { --w: #ecd982; --d: #d8bf55; --h: #b1983a; }
+#veltlin, #veltlin-popis { --w: #e4de88; --d: #cbc356; --h: #a19d39; }
+#rizling-vlassky, #rizling-vlassky-popis { --w: #efe6a6; --d: #dbcf78; --h: #b6aa50; }
+#moravsky-muskat, #moravsky-muskat-popis { --w: #ecd577; --d: #d6b849; --h: #ad9032; }
+#palava, #palava-popis { --w: #e5bf59; --d: #cc9d33; --h: #a0771f; }
+#solaris-sladke, #solaris-sladke-popis { --w: #dc9f36; --d: #bd7a1a; --h: #8f5a10; }
+#cabernet-rose, #cabernet-rose-popis { --w: #f0ab94; --d: #de866c; --h: #b8614a; }
+#frankovka-rose, #frankovka-rose-popis { --w: #ea8482; --d: #d45f61; --h: #a93f45; }
+#iza-bella, #iza-bella-popis { --w: #dc5667; --d: #bd3448; --h: #912236; }
+#cabernet-cervene, #cabernet-cervene-popis { --w: #7d1428; --d: #4c0a18; --h: #35060f; }
+#ruby-cabernet, #ruby-cabernet-popis { --w: #5e0d20; --d: #330610; --h: #22040a; }
+
+/* Mapy */
+.mapa { container-type: inline-size; position: relative; overflow: hidden; background: var(--obloha); }
+.plocha { position: absolute; width: var(--m); left: clamp(100cqw - var(--m), 50cqw - var(--m) * var(--bx), 0px); font-size: 1.1875rem; line-height: 1; }
+.plocha img { width: 100%; height: auto; }
+.plocha span { position: absolute; white-space: nowrap; }
+.obec { font-weight: 600; }
+.plocha .les { color: var(--tlmeny); }
+.ulica { font-size: 1.0625rem; color: var(--tlmeny); transform: rotate(var(--uhol)); transform-origin: 0 50%; }
+.bod { padding: .32em .6em .42em; border-radius: 3px; background: var(--popruh); color: #fff; font-weight: 600; transform: translate(-1.1em, calc(-100% - .7em)); }
+.bod::after { content: ""; position: absolute; left: 1.1em; bottom: -.7em; width: 3px; height: .75em; margin-left: -1.5px; background: var(--popruh); }
+
+/* Vinohrady */
+.vinohrady { background: var(--mrak); }
+.vinohrady-text { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2.2rem 1.5rem; max-width: calc(var(--sirka) + 2 * var(--okraj)); margin-inline: auto; padding: clamp(4.5rem, 8vw, 8rem) var(--okraj) clamp(2.5rem, 5vw, 4.5rem); }
+.vinohrady h2 { grid-column: 1 / -1; max-width: 12em; }
+.vinohrady .stlpec:nth-of-type(1) { grid-column: 1 / 7; max-width: 36rem; }
+.vinohrady .stlpec:nth-of-type(2) { grid-column: 8 / -1; }
+.vinohrady h3 { font-size: 1.5rem; }
+.vinohrady ul { padding: 0; list-style: none; }
+.vinohrady li { padding: .6rem 0 .7rem; border-top: 1.5px solid var(--linka); }
+.mapa-vinice { --bx: .57; height: clamp(26rem, 44.79vw, 54rem); }
+.mapa-vinice .plocha { --m: max(100cqw, 78rem); top: 50%; transform: translateY(-50%); }
+.vinohrady figcaption { padding: .8rem var(--okraj) 1rem; font-size: 1.125rem; color: var(--tlmeny); }
+
+/* Pivnica */
+.pivnica { background: var(--bunda); color: #eceef3; }
+.pivnica-text { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2rem 1.5rem; max-width: calc(var(--sirka) + 2 * var(--okraj)); margin-inline: auto; padding: clamp(4.5rem, 8vw, 8rem) var(--okraj) 3rem; }
+.pivnica h2 { grid-column: 1 / 7; }
+.pivnica .stlpec { grid-column: 7 / -1; max-width: 36rem; color: #d5d8e1; }
+.pivnica canvas { width: 100%; height: 34rem; }
+.pivnica figcaption { display: flex; flex-wrap: wrap; gap: .3rem 2.2rem; padding: 1.2rem var(--okraj) 1.6rem; }
+.pivnica figcaption span::before { content: ""; display: inline-block; width: .55em; height: .55em; margin-right: .5em; border-radius: 50%; background: var(--c); }
+.svetla { --c: var(--kosela); }
+.tmava { --c: #6b6a78; }
+
+/* Degustácie */
+.degustacie { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2rem 1.5rem; max-width: calc(var(--sirka) + 2 * var(--okraj)); margin-inline: auto; padding: clamp(4.5rem, 8vw, 8rem) var(--okraj); }
+.degustacie h2 { grid-column: 1 / 7; }
+.degustacie .stlpec { grid-column: 7 / -1; max-width: 36rem; }
+.telefon { grid-column: 1 / -1; margin-top: 1rem; }
+.telefon a { display: block; width: fit-content; margin-top: .3rem; font-size: clamp(2.6rem, 14.2vw, 9.5rem); font-weight: 600; line-height: .95; letter-spacing: -.02em; color: var(--popruh); text-decoration: none; }
+.telefon a:hover { text-decoration: underline; text-decoration-thickness: .05em; }
+
+/* Kontakt */
+.kontakt { display: grid; grid-template-columns: 1fr 1fr; background: var(--mrak); }
+.mapa-obec {  --bx: .597; grid-row: 1 / 3; min-height: 44rem; background: var(--mrak); }
+.mapa-obec .plocha { --m: max(100cqw, 92rem); top: 50%; transform: translateY(-51.8%); }
+.mapa-zdroj { position: absolute; right: 0; bottom: 0; padding: .2rem .6rem .3rem; background: var(--mrak); font-size: 1rem; color: var(--tlmeny); }
+.kontakt-udaje, .formular { padding: 0 var(--okraj) 0 clamp(1.25rem, 4vw, 4.5rem); max-width: 48rem; }
+.kontakt-udaje { padding-top: clamp(3rem, 5vw, 5rem); }
+address { display: flex; flex-wrap: wrap; gap: 1rem 3.5rem; margin: 1.6rem 0 1rem; font-style: normal; }
+.formular { display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: 1rem 1.2rem; padding-block: 2.4rem clamp(3rem, 5vw, 5rem); }
+.formular > :not(.pole) { grid-column: 1 / -1; }
+.formular h3 { font-size: 2rem; }
+.formular .tlacidlo { justify-self: start; min-width: 11.5rem; }
+.siroke { grid-column: 1 / -1; }
+label { display: block; margin-bottom: .25rem; font-weight: 600; }
+input, textarea { display: block; width: 100%; padding: .5rem .7rem .6rem; border: 1.5px solid var(--linka); border-radius: 3px; background: #fff; color: inherit; font: inherit; }
+textarea { resize: vertical; }
+input:focus-visible, textarea:focus-visible { outline-offset: 0; }
+[aria-invalid="true"] { border-color: var(--popruh); border-width: 2px; }
+.chyba { margin-top: .3rem; color: var(--popruh); font-size: 1.1875rem; line-height: 1.2; }
+.stav:empty { display: none; }
+.stav:focus-visible { outline: 0; }
+.stav { padding: .9rem 1.1rem 1rem; border-radius: 3px; background: #fff; }
+.stav strong { font-weight: 600; }
+.stav[data-stav="ok"] { background: #d5e4d2; }
+.stav[data-stav="chyba"] { background: #f1d6d6; }
+
+.pata { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding: 1.6rem var(--okraj) 1.9rem; background: var(--bunda); color: #c9cdd8; }
+.pata a + a { margin-left: 1.5rem; }
+.pribeh :focus-visible, .pivnica :focus-visible, .pata :focus-visible { outline-color: var(--kosela); }
+
+@media (min-width: 70rem) {
+    /* biele zaplnia prvý rad, ružové, červené a poznámka o nákupe druhý */
+    .prestieranie { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); column-gap: clamp(.8rem, 1.6vw, 1.8rem); }
+    .skupina { display: contents; }
+    .skupina h3 { grid-row: 1; margin-right: 0; }
+    .vzorka { grid-row: 2; grid-column: calc(var(--i) + 1); justify-content: flex-start; }
+    .popis { grid-row: 3; }
+    .ruzove h3, .cervene h3 { grid-row: 4; margin-top: 1.4rem; }
+    .ruzove h3 { grid-column: 1 / 4; }
+    .cervene h3 { grid-column: 4 / 6; }
+    .ruzove .vzorka, .cervene .vzorka { grid-row: 5; }
+    .cervene .vzorka { grid-column: calc(var(--i) + 4); }
+    .ruzove .popis, .cervene .popis { grid-row: 6; }
+    .nakup { grid-column: 6 / 8; grid-row: 5; align-self: center; padding: 0 0 0 1rem; }
+    .popis { grid-template-columns: 3fr 6fr 4fr; padding: 1.8rem 2rem 2rem; }
+    .popis h4 { grid-column: 1; }
+    .popis .typ { grid-column: 1; }
+    .popis .chut { grid-column: 2; grid-row: 1 / 3; }
+    .popis .jedlo { grid-column: 3; grid-row: 1 / 3; }
+}
+
+@media (min-width: 40rem) and (max-width: 69.99rem) {
+    .skupina { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 56rem) {
+    .uvod { --foto: max(112vw, 26rem); min-height: 0; }
+    .hlavicka { flex-direction: column; align-items: flex-start; padding-top: 1.1rem; }
+    .hlavicka nav { gap: .1rem .95rem; padding-bottom: 0; font-size: 1.1875rem; }
+    .hlavicka nav a { padding: .35rem 0; }
+    .logo { width: 12rem; }
+    .uvod-text { width: auto; padding: 1.8rem var(--okraj) 1.2rem; }
+    .uvod-text > p { font-size: 1.3125rem; }
+    .portret { position: relative; margin-inline: calc(50% - var(--foto) / 2); }
+    .uvod::after { right: calc(50% - var(--foto) / 2); }
+    .pribeh, .vinohrady-text, .pivnica-text, .degustacie { display: block; }
+    .pribeh > * + *, .vinohrady-text > * + *, .pivnica-text > * + *, .degustacie > * + * { margin-top: 1.6rem; }
+    .kontakt { grid-template-columns: minmax(0, 1fr); }
+    .mapa-obec { grid-row: auto; min-height: 24rem; }
+    .mapa-obec .plocha { --m: max(100cqw, 66rem); }
+    .kontakt-udaje, .formular { max-width: none; padding-inline: var(--okraj); }
+}
+
+@media (max-width: 34rem) {
+    .formular { grid-template-columns: minmax(0, 1fr); }
+    .nazov { font-size: 1.1875rem; }
+    .druh { font-size: 1.0625rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
 }
