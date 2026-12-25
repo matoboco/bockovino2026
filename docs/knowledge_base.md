@@ -19,7 +19,7 @@ Volám sa Marián Bočko a pochádzam zo sedliackej rodiny, z maminej i otcovej 
 - **Filozofia:** Základ našej práce je vinohrad.
 - **Produkcia:** Integrovaná produkcia (žiadne umelé hnojivá, mechanická plečka, zatrávnenie špeciálnymi bylinami).
 - **Ochrana:** Len prírodné prípravky, meď a síra v limitovaných množstvách.
-- **Rozloha:** Cca 9 hektárov na štyroch miestach v Šenkviciach (obrábajú už 15 rokov).
+- **Rozloha:** Na webe sa neuvádza. Starý údaj (cca 9 hektárov na štyroch miestach, obrábané 15 rokov) už podľa majiteľa webu neplatí (december 2026).
 - **Pôvod hrozna:** Vlastné vinohrady (časť hrozna aj predávajú).
 
 ## Vína
