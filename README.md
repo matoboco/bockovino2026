@@ -38,7 +38,7 @@ Tajné nastavenia workera (`wrangler secret put <NÁZOV>`): `CONTACT_EMAIL_TO`, 
 `SMTP2GO_API_KEY`, `OPENROUTER_API_KEY`, `TURNSTILE_SECRET_KEY`. Repozitár je verejný, súkromné adresy doň nepatria.
 Tajné nastavenia GitHubu: `CLOUDFLARE_ACCOUNT_ID` a `CLOUDFLARE_API_TOKEN` s právami na Workers, Workers Routes a D1.
 
-Turnstile je spoločný s grapestack.sk, widget musí mať medzi doménami `www.bockovino.sk`.
+Turnstile má vinárstvo vlastný widget s doménou `www.bockovino.sk`. Jeho sitekey je vo `worker/wrangler.toml`.
 
 ## Mapy
 

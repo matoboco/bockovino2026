@@ -13,8 +13,8 @@ run_worker_first = ["/api", "/api/*"]
 not_found_handling = "single-page-application"
 
 [vars]
-# Ten istý widget Turnstile ako na grapestack.sk, sitekey je verejný.
-TURNSTILE_SITE_KEY = "0x4AAAAAAExXxtz6jBfkAllN"
+# Sitekey je verejný, tajný kľúč widgetu je v TURNSTILE_SECRET_KEY.
+TURNSTILE_SITE_KEY = "0x4AAAAAAHCV5qzV4-hs65qv"
 TURNSTILE_HOSTNAMES = "www.bockovino.sk"
 REPLY_DOMAIN = "grapestack.sk"
 OPENROUTER_MODEL = "anthropic/claude-sonnet-4.5"
