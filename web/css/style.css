@@ -141,7 +141,7 @@ h1 { font-size: clamp(3rem, 1rem + 4.7vw, 6.4rem); line-height: .9; letter-spaci
 .plocha img { width: 100%; height: auto; }
 .plocha span { position: absolute; white-space: nowrap; }
 .obec { font-weight: 600; }
-.plocha .les { color: var(--tlmeny); }
+.plocha .chotar { color: var(--tlmeny); }
 .ulica { font-size: 1.0625rem; color: var(--tlmeny); transform: rotate(var(--uhol)); transform-origin: 0 50%; }
 .bod { padding: .32em .6em .42em; border-radius: 3px; background: var(--popruh); color: #fff; font-weight: 600; transform: translate(-1.1em, calc(-100% - .7em)); }
 .bod::after { content: ""; position: absolute; left: 1.1em; bottom: -.7em; width: 3px; height: .75em; margin-left: -1.5px; background: var(--popruh); }
@@ -155,8 +155,11 @@ h1 { font-size: clamp(3rem, 1rem + 4.7vw, 6.4rem); line-height: .9; letter-spaci
 .vinohrady h3 { font-size: 1.5rem; }
 .vinohrady ul { padding: 0; list-style: none; }
 .vinohrady li { padding: .6rem 0 .7rem; border-top: 1.5px solid var(--linka); }
-.mapa-vinice { --bx: .57; height: clamp(26rem, 44.79vw, 54rem); }
-.mapa-vinice .plocha { --m: max(100cqw, 78rem); top: 50%; transform: translateY(-50%); }
+.mapa-vinice { --bx: .52; height: clamp(31rem, 48.96vw, 58rem); }
+.mapa-vinice .plocha { --m: max(100cqw, 78rem); --v: calc(var(--m) * .4896); top: clamp(100% - var(--v), 50% - var(--v) * .43, 0px); }
+/* názvy, ktoré by okraj užšej mapy prerezal */
+@container (max-width: 74rem) { .zapad { display: none; } }
+@container (max-width: 47rem) { .sever { display: none; } }
 .vinohrady figcaption { padding: .8rem var(--okraj) 1rem; font-size: 1.125rem; color: var(--tlmeny); }
 
 /* Pivnica */

@@ -155,7 +155,7 @@ def main():
     stream = lambda t: "waterway" in t
     rail = lambda t: t.get("railway") == "rail" and "service" not in t
 
-    okolie = Mapa(48.2760, 17.2750, 17.4060, 1920, 860)
+    okolie = Mapa(48.2878, 17.2750, 17.4060, 1920, 940)
     svg = draw(elements, okolie, (
         ".les{fill:#b4bcc6}.voda{fill:#98a6bb}.potok{stroke:#98a6bb;stroke-width:1.2}"
         ".polna{stroke:#a9b1bf;stroke-width:.7}.ulica{stroke:#8d95a5;stroke-width:1.1}"
