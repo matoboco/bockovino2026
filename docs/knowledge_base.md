@@ -13,7 +13,7 @@ Dátum stiahnutia: 2025-11-21
     - E-mail: vino@mbocko.sk
 
 ## O nás (Príbeh)
-Volám sa Marián Bočko a pochádzam zo sedliackej rodiny, z maminej i otcovej strany. Jedni starí rodičia žili v Šenkviciach a okrem iného sa venovali aj pestovaniu viniča a výrobe vína, druhí bývali v Pavliciach. Detstvo som trávil na dedine a práve tam som si vybudoval vzťah k pôde a k remeslu. Od detstva som sa teda stretával s hroznom a videl, ako dedo dorába víno v pivnici pod chalupou.
+Volám sa Marián Bočko a pochádzam zo sedliackej rodiny, z maminej i otcovej strany. Jedni starí rodičia žili v Šenkviciach a okrem iného sa venovali aj pestovaniu viniča a výrobe vína, druhí bývali v Pavliciach. To síce nie je vinohradnícky kraj, ale každý dedko tam mal doma pár klčov hrozna a dorábal si z nich víno. Detstvo som trávil na dedine a vzťah k pôde a remeslu mám odtiaľ. Od detstva som sa teda stretával s hroznom a videl, ako dedo dorába víno v pivnici pod chalupou.
 
 ## Vinohrady
 - **Filozofia:** Základ našej práce je vinohrad.
