@@ -195,6 +195,13 @@ textarea { resize: vertical; }
 input:focus-visible, textarea:focus-visible { outline-offset: 0; }
 [aria-invalid="true"] { border-color: var(--popruh); border-width: 2px; }
 .chyba { margin-top: .3rem; color: var(--popruh); font-size: 1.1875rem; line-height: 1.2; }
+/* Turnstile je neviditeľný, kým nepotrebuje kliknutie */
+.overenie:empty, .overenie[hidden] { display: none; }
+.sukromie { font-size: 1.125rem; }
+.sukromie summary { width: fit-content; padding-block: .35rem; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.sukromie h4 { margin-top: 1rem; font-size: inherit; }
+.sukromie p { margin-top: .4rem; }
+@media (scripting: none) { .formular .pole, .formular .tlacidlo { display: none; } }
 .stav:empty { display: none; }
 .stav:focus-visible { outline: 0; }
 .stav { padding: .9rem 1.1rem 1rem; border-radius: 3px; background: #fff; }

@@ -1,0 +1,16 @@
+{
+  "name": "bockovino2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler d1 migrations apply bockovino-contacts-db --local && wrangler dev",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "postal-mime": "^3.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.86.0"
+  }
+}

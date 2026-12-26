@@ -68,8 +68,8 @@
 
     <link rel="preload" href="assets/fonts/grenze-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/grenze-latin-ext-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/style.css?v=11">
-    <script src="js/formular.js?v=1" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=12">
+    <script src="js/formular.js?v=2" defer></script>
     <script src="js/vina.js?v=1" defer></script>
 </head>
 
@@ -341,23 +341,40 @@
                 <p>Degustácie a&nbsp;nákup vína po telefonickom dohovore.</p>
             </div>
 
-            <form class="formular" id="formular" action="https://formspree.io/f/xrbjnjzr" method="POST">
+            <form class="formular" id="formular" action="/api/contact" method="POST">
                 <h3>Napíšte nám</h3>
                 <p>Máte záujem o&nbsp;ochutnávku alebo si chcete objednať víno?</p>
                 <div class="pole">
                     <label for="name">Meno a&nbsp;priezvisko</label>
-                    <input type="text" id="name" name="name" autocomplete="name" required>
+                    <input type="text" id="name" name="name" autocomplete="name" maxlength="200" required>
                 </div>
                 <div class="pole">
                     <label for="email">E-mail</label>
-                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required>
                 </div>
                 <div class="pole siroke">
                     <label for="message">Správa</label>
-                    <textarea id="message" name="message" rows="6" required></textarea>
+                    <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
                 </div>
+                <noscript><p>Formulár potrebuje zapnutý JavaScript. Bez neho nám napíšte na <!--email_off--><a href="mailto:vino@mbocko.sk">vino@mbocko.sk</a><!--/email_off--> alebo zavolajte na <a href="tel:+421905446150">+421&nbsp;905&nbsp;446&nbsp;150</a>.</p></noscript>
+                <div class="overenie" id="overenie"></div>
                 <button class="tlacidlo" type="submit">Odoslať správu</button>
                 <div class="stav" id="stav" role="status" tabindex="-1"></div>
+                <details class="sukromie">
+                    <summary>Ako chránime vaše osobné údaje</summary>
+                    <p>Prevádzkovateľ: Ing. Marián Bočko – Vinárstvo, Družstevná 49, 900 81 Šenkvice. Kontakt: <a href="mailto:vino@mbocko.sk">vino@mbocko.sk</a>.</p>
+                    <h4>Aké údaje spracúvame</h4>
+                    <p>Meno, e-mail, obsah správy a nadväzujúcu komunikáciu. Na ochranu formulára evidujeme aj IP adresu a údaje o&nbsp;prehliadači. Údaje poskytujete dobrovoľne, bez nich však nemôžeme vybaviť váš dopyt. Neposielajte citlivé osobné údaje.</p>
+                    <h4>Na čo ich používame</h4>
+                    <p>Na vybavenie dopytu alebo objednávky (čl. 6 ods. 1 písm. b GDPR). Pri ostatnej komunikácii a&nbsp;ochrane proti zneužitiu na základe oprávneného záujmu komunikovať so záujemcami a&nbsp;zabezpečiť web (písm. f). Formulár vás neprihlasuje na marketingové e-maily.</p>
+                    <h4>Kto sa podieľa na spracovaní</h4>
+                    <p>Poštu z&nbsp;formulára technicky zabezpečuje GrapeStack s.r.o., preto vám odpoveď príde z&nbsp;adresy končiacej na grapestack.sk. Využívame Cloudflare na hosting, uloženie údajov a&nbsp;ochranu formulára, SMTP2GO a&nbsp;poskytovateľa e-mailovej schránky na komunikáciu. Meno a&nbsp;obsah konverzácie posielame cez OpenRouter poskytovateľovi AI modelu na prípravu návrhu odpovede. Odpoveď pred odoslaním schvaľuje človek. Služby môžu spracúvať údaje aj mimo EHP, podrobnosti vám dáme na požiadanie.</p>
+                    <p>Cloudflare Turnstile sa načíta až pri použití polí formulára a&nbsp;podľa technických signálov odlišuje ľudí od robotov. Podrobnosti: <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener noreferrer">Ochrana súkromia pri Turnstile</a>.</p>
+                    <h4>Ako dlho</h4>
+                    <p>Podľa trvania vybavovania dopytu a&nbsp;potreby splniť zákonné povinnosti či chrániť právne nároky. O&nbsp;uchovávaní vašej konkrétnej komunikácie vás informujeme na požiadanie.</p>
+                    <h4>Vaše práva</h4>
+                    <p>Podľa podmienok GDPR môžete požiadať o&nbsp;prístup, opravu, vymazanie, obmedzenie spracúvania alebo prenosnosť údajov a&nbsp;namietať spracúvanie na základe oprávneného záujmu. Sťažnosť môžete podať na <a href="https://dataprotection.gov.sk/" target="_blank" rel="noopener noreferrer">Úrad na ochranu osobných údajov SR</a>.</p>
+                </details>
             </form>
         </section>
     </main>
