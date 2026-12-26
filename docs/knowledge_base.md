@@ -21,6 +21,7 @@ Volám sa Marián Bočko a pochádzam zo sedliackej rodiny, z maminej i otcovej 
 - **Ochrana:** Len prírodné prípravky, meď a síra v limitovaných množstvách.
 - **Rozloha:** Na webe sa neuvádza. Starý údaj (cca 9 hektárov na štyroch miestach, obrábané 15 rokov) už podľa majiteľa webu neplatí (december 2026).
 - **Pôvod hrozna:** Vlastné vinohrady (časť hrozna aj predávajú).
+- **Poloha:** Vinohrady sú v modranskom chotári, blízko Šenkvíc. Víno sa vyrába v Šenkviciach (potvrdené v decembri 2026).
 
 ## Vína
 - **Ponuka:** Široká skladba od ľahkých aromatických po dlhšie vyzrievajúce.
